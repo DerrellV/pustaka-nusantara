@@ -1,0 +1,6 @@
+{
+  "name": "Pustaka Nusantara",
+  "description": "Perpustakaan digital modern dengan pencarian katalog yang mudah digunakan dan sistem peminjaman buku online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
